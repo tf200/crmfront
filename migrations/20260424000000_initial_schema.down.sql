@@ -1,0 +1,11 @@
+DROP TABLE IF EXISTS auth_tokens;
+DROP TABLE IF EXISTS sessions;
+DROP TABLE IF EXISTS work_log_intervals;
+DROP TABLE IF EXISTS work_logs;
+DROP TABLE IF EXISTS contracts;
+DROP TABLE IF EXISTS customers;
+DROP TABLE IF EXISTS users;
+DROP TABLE IF EXISTS roles;
+
+DROP TYPE IF EXISTS auth_token_type;
+DROP TYPE IF EXISTS user_status;
